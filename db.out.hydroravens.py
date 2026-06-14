@@ -225,7 +225,7 @@ def write_config(path, csv_path, area_km2):
         '  spin_up_cycles: 1\n'
         '\n'
         'reservoirs:\n'
-        '  e_folding_residence_times__days:\n'
+        '  recession_timescales__days:\n'
         '    - 16       # shallow (placeholder — calibrate)\n'
         '    - 200      # soil zone (placeholder — calibrate)\n'
         '    - 3650     # deep / karst (placeholder — calibrate)\n'

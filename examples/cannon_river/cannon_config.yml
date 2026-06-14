@@ -18,7 +18,7 @@ general:
   spin_up_cycles: 1
 
 reservoirs:
-  e_folding_residence_times__days:
+  recession_timescales__days:
     - 16       # shallow (placeholder — calibrate)
     - 200      # soil zone (placeholder — calibrate)
     - 3650     # deep / karst (placeholder — calibrate)
